@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:27:38.789684+00:00",
+  "generated_at": "2026-12-05T07:50:00.627623+00:00",
   "source": "https://stat.ripe.net/data/country-resource-list/data.json",
   "countries": {
     "AD": {
@@ -7,7 +7,7 @@
       "ipv6_prefixes": 2
     },
     "AE": {
-      "ipv4_prefixes": 1315,
+      "ipv4_prefixes": 1316,
       "ipv6_prefixes": 598
     },
     "AF": {
@@ -27,7 +27,7 @@
       "ipv6_prefixes": 101
     },
     "AM": {
-      "ipv4_prefixes": 212,
+      "ipv4_prefixes": 213,
       "ipv6_prefixes": 56
     },
     "AO": {
@@ -48,7 +48,7 @@
     },
     "AT": {
       "ipv4_prefixes": 2140,
-      "ipv6_prefixes": 602
+      "ipv6_prefixes": 603
     },
     "AU": {
       "ipv4_prefixes": 9963,
@@ -63,7 +63,7 @@
       "ipv6_prefixes": 2
     },
     "AZ": {
-      "ipv4_prefixes": 227,
+      "ipv4_prefixes": 232,
       "ipv6_prefixes": 74
     },
     "BA": {
@@ -75,7 +75,7 @@
       "ipv6_prefixes": 4
     },
     "BD": {
-      "ipv4_prefixes": 2369,
+      "ipv4_prefixes": 2370,
       "ipv6_prefixes": 1708
     },
     "BE": {
@@ -123,8 +123,8 @@
       "ipv6_prefixes": 6
     },
     "BR": {
-      "ipv4_prefixes": 13109,
-      "ipv6_prefixes": 8984
+      "ipv4_prefixes": 13110,
+      "ipv6_prefixes": 8976
     },
     "BS": {
       "ipv4_prefixes": 27,
@@ -147,7 +147,7 @@
       "ipv6_prefixes": 27
     },
     "CA": {
-      "ipv4_prefixes": 9354,
+      "ipv4_prefixes": 9355,
       "ipv6_prefixes": 1155
     },
     "CD": {
@@ -163,7 +163,7 @@
       "ipv6_prefixes": 13
     },
     "CH": {
-      "ipv4_prefixes": 3074,
+      "ipv4_prefixes": 3075,
       "ipv6_prefixes": 880
     },
     "CI": {
@@ -180,7 +180,7 @@
     },
     "CM": {
       "ipv4_prefixes": 60,
-      "ipv6_prefixes": 25
+      "ipv6_prefixes": 24
     },
     "CN": {
       "ipv4_prefixes": 8815,
@@ -188,7 +188,7 @@
     },
     "CO": {
       "ipv4_prefixes": 651,
-      "ipv6_prefixes": 770
+      "ipv6_prefixes": 771
     },
     "CR": {
       "ipv4_prefixes": 185,
@@ -211,11 +211,11 @@
       "ipv6_prefixes": 387
     },
     "CZ": {
-      "ipv4_prefixes": 1805,
+      "ipv4_prefixes": 1806,
       "ipv6_prefixes": 678
     },
     "DE": {
-      "ipv4_prefixes": 11092,
+      "ipv4_prefixes": 11093,
       "ipv6_prefixes": 3125
     },
     "DJ": {
@@ -267,7 +267,7 @@
       "ipv6_prefixes": 0
     },
     "FI": {
-      "ipv4_prefixes": 1147,
+      "ipv4_prefixes": 1148,
       "ipv6_prefixes": 309
     },
     "FJ": {
@@ -383,11 +383,11 @@
       "ipv6_prefixes": 172
     },
     "ID": {
-      "ipv4_prefixes": 6384,
-      "ipv6_prefixes": 2877
+      "ipv4_prefixes": 6385,
+      "ipv6_prefixes": 2878
     },
     "IE": {
-      "ipv4_prefixes": 766,
+      "ipv4_prefixes": 765,
       "ipv6_prefixes": 214
     },
     "IL": {
@@ -415,7 +415,7 @@
       "ipv6_prefixes": 578
     },
     "IS": {
-      "ipv4_prefixes": 177,
+      "ipv4_prefixes": 178,
       "ipv6_prefixes": 72
     },
     "IT": {
@@ -435,11 +435,11 @@
       "ipv6_prefixes": 40
     },
     "JP": {
-      "ipv4_prefixes": 4810,
+      "ipv4_prefixes": 4809,
       "ipv6_prefixes": 788
     },
     "KE": {
-      "ipv4_prefixes": 410,
+      "ipv4_prefixes": 409,
       "ipv6_prefixes": 185
     },
     "KG": {
@@ -479,8 +479,8 @@
       "ipv6_prefixes": 5
     },
     "KZ": {
-      "ipv4_prefixes": 698,
-      "ipv6_prefixes": 98
+      "ipv4_prefixes": 697,
+      "ipv6_prefixes": 97
     },
     "LA": {
       "ipv4_prefixes": 62,
@@ -511,7 +511,7 @@
       "ipv6_prefixes": 8
     },
     "LT": {
-      "ipv4_prefixes": 1448,
+      "ipv4_prefixes": 1447,
       "ipv6_prefixes": 358
     },
     "LU": {
@@ -519,7 +519,7 @@
       "ipv6_prefixes": 108
     },
     "LV": {
-      "ipv4_prefixes": 459,
+      "ipv4_prefixes": 460,
       "ipv6_prefixes": 93
     },
     "LY": {
@@ -607,7 +607,7 @@
       "ipv6_prefixes": 33
     },
     "MX": {
-      "ipv4_prefixes": 1401,
+      "ipv4_prefixes": 1402,
       "ipv6_prefixes": 625
     },
     "MY": {
@@ -643,7 +643,7 @@
       "ipv6_prefixes": 24
     },
     "NL": {
-      "ipv4_prefixes": 6372,
+      "ipv4_prefixes": 6371,
       "ipv6_prefixes": 1938
     },
     "NO": {
@@ -651,8 +651,8 @@
       "ipv6_prefixes": 459
     },
     "NP": {
-      "ipv4_prefixes": 283,
-      "ipv6_prefixes": 167
+      "ipv4_prefixes": 284,
+      "ipv6_prefixes": 168
     },
     "NR": {
       "ipv4_prefixes": 7,
@@ -687,15 +687,15 @@
       "ipv6_prefixes": 26
     },
     "PH": {
-      "ipv4_prefixes": 923,
-      "ipv6_prefixes": 399
+      "ipv4_prefixes": 924,
+      "ipv6_prefixes": 400
     },
     "PK": {
       "ipv4_prefixes": 836,
       "ipv6_prefixes": 357
     },
     "PL": {
-      "ipv4_prefixes": 4345,
+      "ipv4_prefixes": 4346,
       "ipv6_prefixes": 988
     },
     "PM": {
@@ -739,8 +739,8 @@
       "ipv6_prefixes": 92
     },
     "RU": {
-      "ipv4_prefixes": 11522,
-      "ipv6_prefixes": 2180
+      "ipv4_prefixes": 11525,
+      "ipv6_prefixes": 2182
     },
     "RW": {
       "ipv4_prefixes": 32,
@@ -755,7 +755,7 @@
       "ipv6_prefixes": 8
     },
     "SC": {
-      "ipv4_prefixes": 889,
+      "ipv4_prefixes": 888,
       "ipv6_prefixes": 728
     },
     "SD": {
@@ -767,8 +767,8 @@
       "ipv6_prefixes": 862
     },
     "SG": {
-      "ipv4_prefixes": 1910,
-      "ipv6_prefixes": 533
+      "ipv4_prefixes": 1911,
+      "ipv6_prefixes": 534
     },
     "SI": {
       "ipv4_prefixes": 549,
@@ -827,7 +827,7 @@
       "ipv6_prefixes": 1
     },
     "TD": {
-      "ipv4_prefixes": 20,
+      "ipv4_prefixes": 19,
       "ipv6_prefixes": 6
     },
     "TG": {
@@ -883,23 +883,23 @@
       "ipv6_prefixes": 85
     },
     "UA": {
-      "ipv4_prefixes": 2920,
+      "ipv4_prefixes": 2921,
       "ipv6_prefixes": 626
     },
     "UG": {
-      "ipv4_prefixes": 112,
+      "ipv4_prefixes": 113,
       "ipv6_prefixes": 39
     },
     "US": {
-      "ipv4_prefixes": 70628,
-      "ipv6_prefixes": 10960
+      "ipv4_prefixes": 70635,
+      "ipv6_prefixes": 10962
     },
     "UY": {
       "ipv4_prefixes": 93,
       "ipv6_prefixes": 45
     },
     "UZ": {
-      "ipv4_prefixes": 226,
+      "ipv4_prefixes": 227,
       "ipv6_prefixes": 49
     },
     "VA": {
@@ -948,7 +948,7 @@
     },
     "ZA": {
       "ipv4_prefixes": 2225,
-      "ipv6_prefixes": 552
+      "ipv6_prefixes": 551
     },
     "ZM": {
       "ipv4_prefixes": 44,
