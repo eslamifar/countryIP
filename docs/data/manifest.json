@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:17:28.846056+00:00",
+  "generated_at": "2026-12-08T02:02:47.907578+00:00",
   "source": "https://stat.ripe.net/data/country-resource-list/data.json",
   "countries": {
     "AD": {
@@ -651,7 +651,7 @@
       "ipv6_prefixes": 459
     },
     "NP": {
-      "ipv4_prefixes": 284,
+      "ipv4_prefixes": 285,
       "ipv6_prefixes": 168
     },
     "NR": {
@@ -691,8 +691,8 @@
       "ipv6_prefixes": 400
     },
     "PK": {
-      "ipv4_prefixes": 837,
-      "ipv6_prefixes": 358
+      "ipv4_prefixes": 838,
+      "ipv6_prefixes": 359
     },
     "PL": {
       "ipv4_prefixes": 4346,
