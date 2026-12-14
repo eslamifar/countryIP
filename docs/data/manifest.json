@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:29:03.222612+00:00",
+  "generated_at": "2026-12-14T03:49:26.180791+00:00",
   "source": "https://stat.ripe.net/data/country-resource-list/data.json",
   "countries": {
     "AD": {
@@ -123,7 +123,7 @@
       "ipv6_prefixes": 6
     },
     "BR": {
-      "ipv4_prefixes": 13121,
+      "ipv4_prefixes": 13125,
       "ipv6_prefixes": 8985
     },
     "BS": {
@@ -364,7 +364,7 @@
     },
     "HK": {
       "ipv4_prefixes": 3437,
-      "ipv6_prefixes": 954
+      "ipv6_prefixes": 955
     },
     "HN": {
       "ipv4_prefixes": 193,
@@ -383,8 +383,8 @@
       "ipv6_prefixes": 173
     },
     "ID": {
-      "ipv4_prefixes": 6405,
-      "ipv6_prefixes": 2896
+      "ipv4_prefixes": 6407,
+      "ipv6_prefixes": 2898
     },
     "IE": {
       "ipv4_prefixes": 766,
@@ -399,8 +399,8 @@
       "ipv6_prefixes": 17
     },
     "IN": {
-      "ipv4_prefixes": 9363,
-      "ipv6_prefixes": 2956
+      "ipv4_prefixes": 9364,
+      "ipv6_prefixes": 2958
     },
     "IO": {
       "ipv4_prefixes": 2,
@@ -608,7 +608,7 @@
     },
     "MX": {
       "ipv4_prefixes": 1404,
-      "ipv6_prefixes": 626
+      "ipv6_prefixes": 629
     },
     "MY": {
       "ipv4_prefixes": 915,
@@ -687,8 +687,8 @@
       "ipv6_prefixes": 26
     },
     "PH": {
-      "ipv4_prefixes": 924,
-      "ipv6_prefixes": 400
+      "ipv4_prefixes": 925,
+      "ipv6_prefixes": 401
     },
     "PK": {
       "ipv4_prefixes": 838,
@@ -835,8 +835,8 @@
       "ipv6_prefixes": 9
     },
     "TH": {
-      "ipv4_prefixes": 1201,
-      "ipv6_prefixes": 243
+      "ipv4_prefixes": 1204,
+      "ipv6_prefixes": 246
     },
     "TJ": {
       "ipv4_prefixes": 72,
@@ -891,8 +891,8 @@
       "ipv6_prefixes": 39
     },
     "US": {
-      "ipv4_prefixes": 70617,
-      "ipv6_prefixes": 10964
+      "ipv4_prefixes": 70615,
+      "ipv6_prefixes": 10967
     },
     "UY": {
       "ipv4_prefixes": 93,
@@ -923,8 +923,8 @@
       "ipv6_prefixes": 6
     },
     "VN": {
-      "ipv4_prefixes": 1669,
-      "ipv6_prefixes": 975
+      "ipv4_prefixes": 1670,
+      "ipv6_prefixes": 976
     },
     "VU": {
       "ipv4_prefixes": 22,
