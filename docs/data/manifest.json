@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:49:26.180791+00:00",
+  "generated_at": "2026-12-15T10:06:48.125250+00:00",
   "source": "https://stat.ripe.net/data/country-resource-list/data.json",
   "countries": {
     "AD": {
@@ -608,7 +608,7 @@
     },
     "MX": {
       "ipv4_prefixes": 1404,
-      "ipv6_prefixes": 629
+      "ipv6_prefixes": 631
     },
     "MY": {
       "ipv4_prefixes": 915,
@@ -767,7 +767,7 @@
       "ipv6_prefixes": 863
     },
     "SG": {
-      "ipv4_prefixes": 1913,
+      "ipv4_prefixes": 1916,
       "ipv6_prefixes": 535
     },
     "SI": {
