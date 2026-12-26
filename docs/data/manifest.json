@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:55:47.244383+00:00",
+  "generated_at": "2026-12-26T17:41:52.467734+00:00",
   "source": "https://stat.ripe.net/data/country-resource-list/data.json",
   "countries": {
     "AD": {
@@ -52,7 +52,7 @@
     },
     "AU": {
       "ipv4_prefixes": 9965,
-      "ipv6_prefixes": 1745
+      "ipv6_prefixes": 1743
     },
     "AW": {
       "ipv4_prefixes": 13,
@@ -124,7 +124,7 @@
     },
     "BR": {
       "ipv4_prefixes": 13425,
-      "ipv6_prefixes": 8988
+      "ipv6_prefixes": 8989
     },
     "BS": {
       "ipv4_prefixes": 27,
@@ -147,7 +147,7 @@
       "ipv6_prefixes": 27
     },
     "CA": {
-      "ipv4_prefixes": 9358,
+      "ipv4_prefixes": 9359,
       "ipv6_prefixes": 1159
     },
     "CD": {
@@ -183,7 +183,7 @@
       "ipv6_prefixes": 24
     },
     "CN": {
-      "ipv4_prefixes": 8813,
+      "ipv4_prefixes": 8818,
       "ipv6_prefixes": 2066
     },
     "CO": {
@@ -651,8 +651,8 @@
       "ipv6_prefixes": 459
     },
     "NP": {
-      "ipv4_prefixes": 287,
-      "ipv6_prefixes": 170
+      "ipv4_prefixes": 288,
+      "ipv6_prefixes": 171
     },
     "NR": {
       "ipv4_prefixes": 7,
@@ -663,7 +663,7 @@
       "ipv6_prefixes": 2
     },
     "NZ": {
-      "ipv4_prefixes": 1465,
+      "ipv4_prefixes": 1460,
       "ipv6_prefixes": 440
     },
     "OM": {
@@ -691,7 +691,7 @@
       "ipv6_prefixes": 404
     },
     "PK": {
-      "ipv4_prefixes": 841,
+      "ipv4_prefixes": 840,
       "ipv6_prefixes": 362
     },
     "PL": {
@@ -891,8 +891,8 @@
       "ipv6_prefixes": 40
     },
     "US": {
-      "ipv4_prefixes": 71047,
-      "ipv6_prefixes": 10999
+      "ipv4_prefixes": 71050,
+      "ipv6_prefixes": 10998
     },
     "UY": {
       "ipv4_prefixes": 93,
@@ -924,7 +924,7 @@
     },
     "VN": {
       "ipv4_prefixes": 1671,
-      "ipv6_prefixes": 976
+      "ipv6_prefixes": 978
     },
     "VU": {
       "ipv4_prefixes": 22,
